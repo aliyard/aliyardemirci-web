@@ -1,7 +1,7 @@
 # Proje: Prof. Dr. H. Aliyar Demirci akademik web sitesi
 
 ## Amaç
-Pamukkale Üniversitesi Hukuk Fakültesi Dekanı Prof. Dr. H. Aliyar Demirci için ücretsiz, profesyonel, Türkçe, statik (HTML + CSS) akademik web sitesi. GitHub Pages'te yayınlanır; sonra kendi alan adı bağlanır.
+Pamukkale Üniversitesi Hukuk Fakültesi Dekanı Prof. Dr. H. Aliyar Demirci için ücretsiz, profesyonel, Türkçe, statik (HTML + CSS) akademik web sitesi. GitHub Pages'te https://aliyardemirci.com adresinde yayında.
 
 ## Kişiler ve kullanıcı
 - Siteyi güncelleyecek kişi: **Arif** (Mekatronik Mühendisliği öğrencisi). Hoca siteyi kendisi güncellemeyecek.
@@ -30,6 +30,15 @@ Pamukkale Üniversitesi Hukuk Fakültesi Dekanı Prof. Dr. H. Aliyar Demirci iç
 - `iletisim.html`
 - `404.html`
 - `css/style.css`, `js/menu.js` (telefonda menü düğmesi)
+- `en/` İngilizce sürüm (Arif onayı, 30 Kasım 2026): Türkçe sayfaların **aynı dosya adlarıyla** İngilizce karşılıkları (`en/index.html`, `en/ozgecmis.html` …). 404 yalnızca kökte.
+- `favicon.ico`, `images/icon-192.png`, `images/apple-touch-icon.png` (site simgesi: lacivert zemin, beyaz "AD", bordo çizgi)
+- `images/paylasim-tr.jpg`, `images/paylasim-en.jpg` (1200×630 paylaşım görselleri, `og:image`)
+
+## İngilizce sürüm kuralları
+- Sağ üstte dil düğmesi (`<nav class="dil">`): masaüstünde "TR | EN" (açık olan vurgulu), telefonda yalnızca diğer dil. Her sayfa diğer dildeki **aynı sayfaya** bağlanır.
+- **Senkron:** Türkçe sayfada bir şey değişince `en/` içindeki aynı sayfa da güncellenir. Yayın künyeleri İngilizce sayfalarda da **orijinal Türkçe** halleriyle durur (`lang="tr"`); çevrilmez. Yalnızca başlıklar, menüler, özgeçmiş, dersler, iletişim ve tanıtım yazısı çevrilir.
+- Her sayfada `hreflang` (tr, en, x-default=tr) ve dile göre `og:locale`. Yeni sayfa eklenirse iki dilde de eklenir ve `sitemap.xml`'e (iki adres) yazılır.
+- `en/` sayfalarında yollar `../css/`, `../js/`, `../images/` ile başlar. `404.html` mutlak yollar kullanır (`/css/style.css`, `/`), çünkü `/en/...` altındaki bulunamayan adreslerde de gösterilir.
 
 ## Tasarım
 - Renkler: zemin `#FAF8F3`, metin `#2B2B2B`, ana lacivert `#1F3A5F`, vurgu bordo `#8B2E2E` (CSS değişkenleri `:root` içinde).
@@ -48,13 +57,20 @@ Pamukkale Üniversitesi Hukuk Fakültesi Dekanı Prof. Dr. H. Aliyar Demirci iç
 ## Özgeçmişte çelişkili/belirsiz olup Arif'e sorulacaklar (kendin karar verme)
 - "Kamusal Alanda Medenîleşme…" ve "Bir Biyografinin İzinde…" gibi satırlarda editör/baskı bilgileri özgeçmişteki gibi bırakıldı.
 
-## Yayın akışı
-1. GitHub hesabı + depo (repository) → Settings → Pages → kaynak: `main` dalı, `/ (root)`.
-2. Site önce `https://KULLANICI.github.io/DEPO/` adresinde yayına girer.
-3. Alan adı (.com / .com.tr) alınır, hoca adına kayıtlı olması önerildi. Alan adı henüz seçilmedi. Önce GitHub Pages ayarına yazılır, sonra DNS kayıtları girilir, HTTPS açılır. Alan adı hazır olunca kök dizine `CNAME` dosyası eklenir (içinde sadece alan adı). **Alan adı seçilmeden CNAME oluşturma.**
+## Yayın (canlı)
+- Canlı adres: **https://aliyardemirci.com** (GitHub Pages, depo `github.com/aliyard/aliyardemirci-web`, `main` dalı, `/ (root)`). Eski `arifcandemirci/...` deposu taşındı.
+- `CNAME` dosyası (içinde `aliyardemirci.com`) GitHub Pages ayarından oluştu. **Dokunma.**
+- DNS: `@` için 4 A kaydı (185.199.108-111.153), `www` için CNAME → `aliyard.github.io`. HTTPS açık; http ve www adresleri https://aliyardemirci.com'a yönleniyor.
+- Push sonrası yayın 1-2 dakika sürer (`gh api repos/aliyard/aliyardemirci-web/pages/builds/latest` ile durum görülebilir).
+
+## Arama motoru (SEO) ayarları (yapıldı, bozma)
+- Hocanın tam adı: **Hüseyin** Aliyar Demirci (Arif verdi; dekan sayfasında da böyle). Ana sayfa `<title>` ve `<h1>`: "Prof. Dr. Hüseyin Aliyar Demirci". Diğer sayfalar "Sayfa | Prof. Dr. H. Aliyar Demirci".
+- Her sayfada: ayrı `meta description` (≤160 karakter, yalnızca sitedeki bilgi), `canonical`, Open Graph (`og:locale` tr_TR). `404.html`: `noindex`.
+- `index.html`: JSON-LD `@graph` = WebSite (site adı "Prof. Dr. Hüseyin Aliyar Demirci", Google'da site adı olarak görünsün diye) + Person. `en/index.html`: İngilizce Person. Telefon yok. `sameAs` şimdilik yok; YÖK profili eklenmeyecek (Arif kararı, 30 Kasım 2026).
+- `sitemap.xml` (24 adres: 12 Türkçe + 12 İngilizce, 404 hariç) ve `robots.txt` kök dizinde. Sayfa eklenir/değişirse sitemap `lastmod` güncellenir.
 
 ## "Friday check" (Cuma kontrolü)
-Arif "Friday check" dediğinde: canlı siteyi aç, tüm sayfaların yüklendiğini, menü ve iç bağlantıların çalıştığını, fotoğrafın göründüğünü, telefon ve bilgisayar görünümünde bozukluk olmadığını kontrol et ve kısa, sade bir rapor ver. Canlı adres henüz yoksa bunu söyle.
+Arif "Friday check" dediğinde: canlı siteyi aç, tüm sayfaların yüklendiğini, menü ve iç bağlantıların çalıştığını, fotoğrafın göründüğünü, telefon ve bilgisayar görünümünde bozukluk olmadığını kontrol et ve kısa, sade bir rapor ver. Canlı adres: https://aliyardemirci.com
 
 ## Çalışma şekli
 - Değişiklik yapmadan önce ne yapacağını bir cümleyle söyle; bitince ne değiştiğini kısaca özetle.
