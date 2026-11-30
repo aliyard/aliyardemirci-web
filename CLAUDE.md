@@ -43,9 +43,9 @@ Pamukkale Üniversitesi Hukuk Fakültesi Dekanı Prof. Dr. H. Aliyar Demirci iç
 - "Endülüs'ün Aynasında…" kitap bölümlerinden kaldırıldı (Arif kararı, 17 Kasım 2026); bildirilerde ve katıldığı bilimsel toplantılarda (27-30 Nisan 2017, Barcelona) duruyor.
 - "31 Mart 2024 Mahallî Seçimleri" makalesi bir kez gösteriliyor (özgeçmişte iki kez geçiyordu).
 - Yazım: Gelişimi, sayı, Osmanlı-Türk, Meşrutiyet.
+- "Ali Fuad Başgil" (Modern Türkiye'de Siyasî Düşünce, Liberalizm, C. 7, İletişim Yayınları, 2005) sayfa: ss. 282-299. Doğru aralık bu (Arif teyidi, 30 Kasım 2026).
 
 ## Özgeçmişte çelişkili/belirsiz olup Arif'e sorulacaklar (kendin karar verme)
-- "Ali Fuad Başgil" maddesi (İletişim Yayınları, 2005): özgeçmişte ss. 282-299 yazıyor; bu aralık "Meşrutiyet Dönemi" için de yazılıydı ve o ss. 11-23 olarak düzeltildi. Başgil maddesinin sayfa aralığını hocadan teyit ettir.
 - "Kamusal Alanda Medenîleşme…" ve "Bir Biyografinin İzinde…" gibi satırlarda editör/baskı bilgileri özgeçmişteki gibi bırakıldı.
 
 ## Yayın akışı
