@@ -12,7 +12,7 @@ Pamukkale Üniversitesi Hukuk Fakültesi Dekanı Prof. Dr. H. Aliyar Demirci iç
 2. Kişisel cep telefonu ve ev adresi yayınlanmaz. Onaylı iletişim: Dekanlık telefonu `258 296 28 08` ve `ademirci@pau.edu.tr`.
 3. Duyurular sayfası YOK.
 4. Hoca bölüm başkanlığı dahil görevlerine devam ediyor.
-5. Fotoğraf: ana sayfada `images/haliyar-demirci-portre.png` (orijinal `images/haliyar-demirci.png` dosyasının beyaz arka planı gri-mavi stüdyo rengiyle değiştirilmiş hali; orijinali silme). Orijinalde saçın tepesi kesik; hocadan üstünde boşluk olan bir fotoğraf gelirse ikisi de yenilenir.
+5. Fotoğraf: ana sayfada ve paylaşım etiketlerinde `images/haliyar-demirci-dekanlik.jpg` (640×800). Kaynak: Hukuk Fakültesi dekan sayfasındaki fotoğraf (https://www.pau.edu.tr/hf/tr/sayfa/dekan-14), göğüsten yukarı kırpıldı (Arif kararı, 30 Kasım 2026). Eski `images/haliyar-demirci.png` dosyasını silme.
 6. Sayfa yapısı değişmeyecek (aşağıya bak). Yeni sayfa eklemeden önce Arif'e sor.
 
 ## Sayfa yapısı (dosya adları)
