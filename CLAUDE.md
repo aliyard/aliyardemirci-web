@@ -26,7 +26,7 @@ Pamukkale Üniversitesi Hukuk Fakültesi Dekanı Prof. Dr. H. Aliyar Demirci iç
   - `davetli-konusmalar.html`
   - `editorluk.html`
   - `juri-uyelikleri-ve-organizasyonlar.html` (2015: organizasyon + jüri, 2016: yalnızca organizasyon)
-- `dersler.html`
+- `dersler.html` (her ders PAÜ EBS ders sayfasına bağlı, yeni sekmede açılır; İngilizce sayfada `lng=2`. Adresler EBS program sayfalarından alındı: lisans `Program.aspx?lng=1&dzy=3&br=20&bl=55&pr=49`, YL `dzy=6&br=427&bl=490&pr=454`, doktora `dzy=8&br=427&bl=490&pr=340`. "Siyaset Bilimine Giriş" EBS'de bulunamadı, bağlantısız.)
 - `iletisim.html`
 - `404.html`
 - `css/style.css`, `js/menu.js` (telefonda menü düğmesi)
@@ -35,12 +35,14 @@ Pamukkale Üniversitesi Hukuk Fakültesi Dekanı Prof. Dr. H. Aliyar Demirci iç
 - `images/paylasim-tr.jpg`, `images/paylasim-en.jpg` (1200×630 paylaşım görselleri, `og:image`)
 
 ## İngilizce sürüm kuralları
-- Sağ üstte dil düğmesi (`<nav class="dil">`): masaüstünde "TR | EN" (açık olan vurgulu), telefonda yalnızca diğer dil. Her sayfa diğer dildeki **aynı sayfaya** bağlanır.
+- Sağ üstte dil düğmesi (`<nav class="dil">`): çerçeveli "TR | EN" kutusu, seçili dil beyaz zeminde. Telefonda da ikisi görünür; menü düğmesi telefonda ☰ simgesi (`aria-label` Menü/Menu). Her sayfa diğer dildeki **aynı sayfaya** bağlanır.
 - **Senkron:** Türkçe sayfada bir şey değişince `en/` içindeki aynı sayfa da güncellenir. Yayın künyeleri İngilizce sayfalarda da **orijinal Türkçe** halleriyle durur (`lang="tr"`); çevrilmez. Yalnızca başlıklar, menüler, özgeçmiş, dersler, iletişim ve tanıtım yazısı çevrilir.
 - Her sayfada `hreflang` (tr, en, x-default=tr) ve dile göre `og:locale`. Yeni sayfa eklenirse iki dilde de eklenir ve `sitemap.xml`'e (iki adres) yazılır.
 - `en/` sayfalarında yollar `../css/`, `../js/`, `../images/` ile başlar. `404.html` mutlak yollar kullanır (`/css/style.css`, `/`), çünkü `/en/...` altındaki bulunamayan adreslerde de gösterilir.
 
 ## Tasarım
+- **CSS değişince** tüm sayfalardaki `css/style.css?v=TARİH` sürüm etiketini güncelle (tarayıcı önbelleği eski CSS'i göstermesin; bir kez EN düğmesi bu yüzden görünmedi).
+- Dolgu/açıklama cümlesi ekleme ("Yayınlar ve akademik faaliyetler.", "Doçentlik öncesi ödüller.", "Bu sitede" gibi). Arif bunları yapay zekâ izi olarak görüyor ve kaldırttı (1 Aralık 2026). Başlık + içerik yeterli.
 - Renkler: zemin `#FAF8F3`, metin `#2B2B2B`, ana lacivert `#1F3A5F`, vurgu bordo `#8B2E2E` (CSS değişkenleri `:root` içinde).
 - Yazı tipleri: başlıklar **Playfair Display**, metin **Inter** (Google Fonts, her HTML dosyasının `<head>` kısmında).
 - Dil: Türkçe (`<html lang="tr">`). İngilizce sürüm sadece istenirse, sonra.
